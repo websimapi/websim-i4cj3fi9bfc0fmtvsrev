@@ -1,0 +1,174 @@
+body {
+    font-family: sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.game-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.mode-selection {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.9em;
+    color: #666;
+}
+
+.mode-selection button {
+    padding: 5px 10px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.9em;
+    transition: background-color 0.2s ease;
+}
+
+.mode-selection button:hover {
+     background-color: #5a6268;
+}
+
+
+#gubby-container {
+    margin-bottom: 20px;
+    position: relative; 
+    display: inline-block; 
+}
+
+#gubby-image {
+    width: 150px;
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+#gubby-image:hover {
+    transform: scale(1.05);
+}
+
+#gubby-image:active {
+    transform: scale(0.95);
+}
+
+#pill-image {
+    position: absolute;
+    width: 30px; 
+    height: auto;
+    top: 10px; 
+    right: 10px; 
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+    z-index: 10; 
+}
+
+#pill-image:hover {
+     transform: scale(1.1);
+}
+
+#pill-image:active {
+     transform: scale(0.9);
+}
+
+
+#gubby-status {
+    margin-top: 15px;
+    font-size: 1.1em;
+    color: #555;
+    min-height: 1.3em; 
+}
+
+/* Mood based styles */
+.annoyed #gubby-image {
+    filter: brightness(0.8);
+}
+
+.very-annoyed #gubby-image {
+    animation: shake 0.5s infinite;
+}
+
+.mad #gubby-image {
+    filter: brightness(0.6) sepia(1) hue-rotate(300deg); 
+}
+
+.interaction-area {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#message-input {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+#send-message {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s ease;
+}
+
+#send-message:hover {
+    background-color: #0056b3;
+}
+
+#send-message:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+#try-again-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: #28a745; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.2s ease;
+}
+
+#try-again-button:hover {
+    background-color: #218838;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Animation for shaking */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make Gubby Mad</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "canvas-confetti": "https://cdn.skypack.dev/canvas-confetti"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="game-container">
+        <h1>Make Gubby Mad!</h1>
+
+        <!-- Mode Selection Area -->
+        <div class="mode-selection">
+            <button id="mode-toggle-button">Switch to Hard Mode</button>
+            <span id="current-mode-text">Current Mode: Normal</span>
+        </div>
+
+        <div id="gubby-container">
+            <img id="gubby-image" src="/Gubby_CutiePatootie.png" alt="Gubby">
+            <img id="pill-image" src="" alt="Annoyance Reducing Pill" class="hidden"> 
+            <p id="gubby-status">Gubby is feeling okay...</p>
+        </div>
+
+        <div class="interaction-area">
+            <input type="text" id="message-input" placeholder="Say something to Gubby...">
+            <button id="send-message">Send</button>
+        </div>
+        <!-- Add the Try Again button -->
+        <button id="try-again-button" class="hidden">Try Again</button>
+    </div>
+    <script type="module" src="script.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
